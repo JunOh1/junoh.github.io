@@ -1054,7 +1054,8 @@ export default {
       "reverse-engineering": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5525158",
       "resume-washing": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6428260",
       "interlocking-directors": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7644479",
-      "ghost-jobs": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7685578"
+      "ghost-jobs": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7685578",
+      "trade-secrets": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781161"
     };
 
     if (path.startsWith("/go/")) {
