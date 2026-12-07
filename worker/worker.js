@@ -974,7 +974,8 @@ function isBannedBotIp(ip) {
     "204.101.161.15",
     "194.5.49.21",
     "193.187.110.182",
-    "45.138.12.37"
+    "45.138.12.37",
+    "83.140.157.175"
   ].includes(ip);
 }
 
@@ -1921,7 +1922,8 @@ export default {
             '204.101.161.15',
             '194.5.49.21',
             '193.187.110.182',
-            '45.138.12.37'
+            '45.138.12.37',
+            '83.140.157.175'
           ) THEN 1
           WHEN lower(coalesce(org,'')) LIKE '%rapidseedbox%' THEN 1
           WHEN ip IN (
@@ -2800,7 +2802,8 @@ export default {
             '204.101.161.15',
             '194.5.49.21',
             '193.187.110.182',
-            '45.138.12.37'
+            '45.138.12.37',
+            '83.140.157.175'
           ) THEN 1
           WHEN lower(coalesce(org,'')) LIKE '%cloudflare%' THEN 1
           WHEN lower(coalesce(org,'')) LIKE '%amazon%' THEN 1
@@ -3191,7 +3194,8 @@ export default {
             '204.101.161.15',
             '194.5.49.21',
             '193.187.110.182',
-            '45.138.12.37'
+            '45.138.12.37',
+            '83.140.157.175'
           ) THEN 1
           WHEN EXISTS (
             SELECT 1
@@ -4093,7 +4097,8 @@ export default {
             '204.101.161.15',
             '194.5.49.21',
             '193.187.110.182',
-            '45.138.12.37'
+            '45.138.12.37',
+            '83.140.157.175'
           ) THEN 1
           WHEN lower(coalesce(org,'')) LIKE '%cloudflare%' THEN 1
           WHEN lower(coalesce(org,'')) LIKE '%collyer quay%' THEN 1
